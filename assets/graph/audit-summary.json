@@ -1,0 +1,14 @@
+{
+  "root": "593015b9a76a11554f0a05c3b77a4723c6baaefb8bdd4175712a7320714b8ea8i0",
+  "source": "https://ord.net",
+  "listSource": "https://ordinals.com",
+  "verifiedNodes": 4155,
+  "descendants": 4155,
+  "changedParents": 3884,
+  "changedChildren": 12,
+  "addedNodes": 1283,
+  "missingParentLinks": 21804,
+  "missingChildLinks": 21804,
+  "completedAt": "2026-11-13T01:34:38.569Z",
+  "edgeDisagreements": 0
+}
